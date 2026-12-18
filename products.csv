@@ -1,0 +1,101 @@
+﻿id,name,category,price,quantity
+P001,Myanmar Rice,Grains,3500,15
+P002,Broken Rice,Grains,2800,20
+P003,Sticky Rice,Grains,4200,25
+P004,Basmati Rice,Grains,6500,30
+P005,Glutinous Rice Flour,Grains,2200,40
+P006,Wheat Flour,Grains,2500,50
+P007,Corn Flour,Grains,1800,15
+P008,Oatmeal,Grains,5200,20
+P009,Rice Vermicelli,Grains,1600,25
+P010,Dried Noodles,Grains,2000,30
+P011,Palm Oil,Cooking,6500,40
+P012,Groundnut Oil,Cooking,8500,50
+P013,Sunflower Oil,Cooking,9000,15
+P014,Sesame Oil,Cooking,7500,20
+P015,Fish Sauce,Cooking,3000,25
+P016,Soy Sauce,Cooking,2800,30
+P017,Vinegar,Cooking,1800,40
+P018,Salt,Cooking,700,50
+P019,Sugar,Cooking,2200,15
+P020,Baking Powder,Cooking,1500,20
+P021,Potato,Vegetables,1800,25
+P022,Onion,Vegetables,2200,30
+P023,Garlic,Vegetables,3500,40
+P024,Tomato,Vegetables,2000,50
+P025,Carrot,Vegetables,2500,15
+P026,Cabbage,Vegetables,1800,20
+P027,Cauliflower,Vegetables,2800,25
+P028,Water Spinach,Vegetables,1200,30
+P029,Green Chili,Vegetables,1800,40
+P030,Pumpkin,Vegetables,1600,50
+P031,Banana,Fruits,1800,15
+P032,Apple,Fruits,4500,20
+P033,Orange,Fruits,3200,25
+P034,Mango,Fruits,3000,30
+P035,Papaya,Fruits,2200,40
+P036,Watermelon,Fruits,2500,50
+P037,Pineapple,Fruits,2800,15
+P038,Guava,Fruits,2000,20
+P039,Lime,Fruits,1500,25
+P040,Avocado,Fruits,3500,30
+P041,Fresh Milk,Dairy & Eggs,2800,40
+P042,UHT Milk,Dairy & Eggs,3200,50
+P043,Yogurt,Dairy & Eggs,2500,15
+P044,Butter,Dairy & Eggs,6500,20
+P045,Cheese,Dairy & Eggs,7500,25
+P046,Chicken Eggs,Dairy & Eggs,500,30
+P047,Duck Eggs,Dairy & Eggs,700,40
+P048,Condensed Milk,Dairy & Eggs,2600,50
+P049,Milk Powder,Dairy & Eggs,8500,15
+P050,Cream,Dairy & Eggs,5000,20
+P051,Chicken,Meat & Seafood,7500,25
+P052,Pork,Meat & Seafood,9000,30
+P053,Beef,Meat & Seafood,11000,40
+P054,Dried Fish,Meat & Seafood,6500,50
+P055,Fresh Fish,Meat & Seafood,8000,15
+P056,Prawns,Meat & Seafood,12000,20
+P057,Squid,Meat & Seafood,9500,25
+P058,Chicken Sausage,Meat & Seafood,4500,30
+P059,Canned Sardines,Meat & Seafood,3000,40
+P060,Fish Balls,Meat & Seafood,4000,50
+P061,Potato Chips,Snacks,1800,15
+P062,Peanut Snacks,Snacks,1200,20
+P063,Biscuits,Snacks,1500,25
+P064,Crackers,Snacks,1300,30
+P065,Instant Popcorn,Snacks,2500,40
+P066,Chocolate Bar,Snacks,2200,50
+P067,Jelly Cups,Snacks,1000,15
+P068,Wafer Biscuits,Snacks,1700,20
+P069,Roasted Chickpeas,Snacks,1600,25
+P070,Rice Crackers,Snacks,2000,30
+P071,Bottled Water,Beverages,500,40
+P072,Green Tea,Beverages,1800,50
+P073,Black Tea,Beverages,2000,15
+P074,Instant Coffee,Beverages,3500,20
+P075,Coffee Mix,Beverages,2500,25
+P076,Orange Juice,Beverages,2800,30
+P077,Apple Juice,Beverages,3000,40
+P078,Soy Milk,Beverages,2200,50
+P079,Soft Drink,Beverages,1500,15
+P080,Energy Drink,Beverages,2500,20
+P081,Dishwashing Liquid,Household,2500,25
+P082,Laundry Detergent,Household,4500,30
+P083,Bar Soap,Household,1200,40
+P084,Toothpaste,Household,2800,50
+P085,Toothbrush,Household,1500,15
+P086,Shampoo,Household,3800,20
+P087,Toilet Paper,Household,2200,25
+P088,Tissue Box,Household,1800,30
+P089,Trash Bags,Household,2000,40
+P090,Floor Cleaner,Household,3200,50
+P091,Canned Corn,Canned & Packaged,2500,15
+P092,Canned Beans,Canned & Packaged,2800,20
+P093,Tomato Paste,Canned & Packaged,2200,25
+P094,Instant Noodles,Canned & Packaged,900,30
+P095,Coconut Milk,Canned & Packaged,2500,40
+P096,Peanut Butter,Canned & Packaged,4500,50
+P097,Jam,Canned & Packaged,3500,15
+P098,Curry Paste,Canned & Packaged,1800,20
+P099,Dried Mushrooms,Canned & Packaged,5000,25
+P100,Pickled Tea Leaves,Canned & Packaged,3000,30
