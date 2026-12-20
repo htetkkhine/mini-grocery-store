@@ -9,18 +9,7 @@ class Product:
         self.quantity = quantity
     def display_info(self):
         print(f"ID: {self.id}, Name: {self.name}, Category: {self.category}, Price: {self.price} MMK, Stock: {self.quantity}")
-    def update_stock(self, new_quantity):
-        self.quantity = new_quantity
-    def add_stock(self, amount):
-        self.quantity += amount
-    def reduce_stock(self, amount):
-        if amount <= 0:
-            print("Amount must be above zero.")
-        elif amount > self.quantity:
-            print("No enough stock!")
-        else:
-            self.quantity -= amount
-            print("Stock reduced successfully.") 
+    
 def add_product():
     new_id = input("Enter Product ID: ")
     products = load_products()
